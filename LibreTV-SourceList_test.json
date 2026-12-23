@@ -30,8 +30,13 @@
       "url": "https://api.guangsuapi.com/api.php/provide/vod"
     },
     {
-      "name": "raw.githubusercontent.com",
-      "url": "https://raw.githubusercontent.com/fzmir/IPTV/main/cs.m3u"
+      "name": "🎥无尽资源",
+      "url": "https://api.wujinapi.me/api.php/provide/vod"
+    },
+     {
+      "name": "🎥电影天堂",
+      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod"
+     },
     }
   ]
 }
