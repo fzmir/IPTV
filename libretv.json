@@ -38,15 +38,9 @@
       "url": "https://caiji.dyttzyapi.com/api.php/provide/vod"
      }
     {
-  "name": "我的电视直播源",
-  "version": 2,
-  "liveSources": [
-    {
       "name": "中文直播频道",
       "url": "https://raw.githubusercontent.com/fzmir/IPTV/main/libretv.cs.m3u",
       "epg": "https://example.com/epg.xml.gz"
     }
-  ]
-}
   ]
 }
