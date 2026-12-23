@@ -1,0 +1,37 @@
+{
+  "name": "LibreTV-SourceList",
+  "version": 2,
+  "exportedAt": 1798008594191,
+  "sources": [
+    {
+      "name": "🎥┃量子┃资源",
+      "url": "http://cj.lziapi.com/api.php/provide/vod/from/lz.m3u8",
+      "isAdult": false
+    },
+    {
+      "name": "🎥┃暴风┃资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "🎥┃爱坤┃资源",
+      "url": "https://ikunzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "🎥┃豪华┃资源",
+      "url": "https://hhzyapi.com/api.php/provide/vod/?ac=list"
+    },
+    {
+      "name": "🎥┃红牛┃资源",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod"
+    },
+    {
+      "name": "🎥┃光速┃资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/fzmir/IPTV/main/cs.m3u"
+    }
+  ]
+}
