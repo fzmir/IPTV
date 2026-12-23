@@ -112,7 +112,7 @@
   "liveSources": [
     {
       "name": "raw.githubusercontent.com",
-      "url": "https://raw.githubusercontent.com/fzmir/IPTV/main/cs.m3u",
+      "url": "https://raw.githubusercontent.com/fzmir/IPTV/main/libretv-fzmir.m3u",
       "epg": "https://epg.112114.xyz/pp.xml"
     }
   ]
