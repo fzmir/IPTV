@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV-SourceList",
+  "name": "fzmir-LibreTV-SourceList",
   "version": 2,
   "exportedAt": 1798008594191,
   "sources": [
@@ -37,10 +37,10 @@
       "name": "🎥电影天堂",
       "url": "https://caiji.dyttzyapi.com/api.php/provide/vod"
      }
-    {
-      "name": "中文直播频道",
-      "url": "https://raw.githubusercontent.com/fzmir/IPTV/main/libretv.cs.m3u",
-      "epg": "https://example.com/epg.xml.gz"
+     {
+     "name": "中国电视直播",
+      "url": "https://raw.githubusercontent.com/fzmir/IPTV/main/cs.m3u"
     }
   ]
 }
+   
