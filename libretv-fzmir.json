@@ -111,7 +111,7 @@
   ],
   "liveSources": [
     {
-      "name": "raw.githubusercontent.com",
+      "name": "中国直播电视",
       "url": "https://raw.githubusercontent.com/fzmir/IPTV/main/libretv-fzmir.m3u",
       "epg": "https://epg.112114.xyz/pp.xml"
     }
